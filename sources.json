@@ -20,6 +20,12 @@
       "categories": ["开发"]
     },
     {
+      "id": "com.pi.editor",
+      "repo": "PiWorkAgent/PiWork-Plugin-Editor",
+      "official": true,
+      "categories": ["开发"]
+    },
+    {
       "id": "com.pi.files",
       "repo": "PiWorkAgent/PiWork-Plugin-Files",
       "official": true,

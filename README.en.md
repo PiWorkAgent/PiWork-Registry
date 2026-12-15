@@ -32,6 +32,7 @@ The client verifies every zip by `sha256`; download URLs are stable absolute URL
 | `com.pi.browser` | [PiWork-Plugin-Browser](https://github.com/PiWorkAgent/PiWork-Plugin-Browser) |
 | `com.pi.devdocs` | [PiWork-Plugin-Docs](https://github.com/PiWorkAgent/PiWork-Plugin-Docs) |
 | `com.pi.diagnostics` | [PiWork-Plugin-Diagnostics](https://github.com/PiWorkAgent/PiWork-Plugin-Diagnostics) |
+| `com.pi.editor` | [PiWork-Plugin-Editor](https://github.com/PiWorkAgent/PiWork-Plugin-Editor) |
 | `com.pi.files` | [PiWork-Plugin-Files](https://github.com/PiWorkAgent/PiWork-Plugin-Files) |
 | `com.pi.tasks` | [PiWork-Plugin-Tasks](https://github.com/PiWorkAgent/PiWork-Plugin-Tasks) |
 
