@@ -8,6 +8,12 @@
       "categories": ["工具"]
     },
     {
+      "id": "com.pi.changes",
+      "repo": "PiWorkAgent/PiWork-Plugin-Changes",
+      "official": true,
+      "categories": ["开发"]
+    },
+    {
       "id": "com.pi.devdocs",
       "repo": "PiWorkAgent/PiWork-Plugin-Docs",
       "official": true,
