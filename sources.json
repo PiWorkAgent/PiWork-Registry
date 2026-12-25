@@ -20,12 +20,6 @@
       "categories": ["开发"]
     },
     {
-      "id": "com.pi.diagnostics",
-      "repo": "PiWorkAgent/PiWork-Plugin-Diagnostics",
-      "official": true,
-      "categories": ["开发"]
-    },
-    {
       "id": "com.pi.editor",
       "repo": "PiWorkAgent/PiWork-Plugin-Editor",
       "official": true,
